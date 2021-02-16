@@ -18,6 +18,6 @@ Fri, 12 Feb
 - Lucy: Using the coverage html report we established that the area of lowest coverage was the view.py file, where our business logic is stored.  We initially wrote tests for 'JoinPackView', covering the three possible scenarios for joining a pack: no pack code entered, invalid code entered or valid code entered.  We used this [testing article](https://www.dev2qa.com/how-to-use-django-test-client-to-test-views/) to understand the format of the tests.
 - Mel: Added a passing test that checks the Create Food View returns an error message if food is added to the log with invalid data. Next step is to test the food is stored successfully in the database but as this is linked to the pack_id foreign key which comes from the session, we need to research further.  
 
-Tues, 15 Feb
+Mon, 15 Feb
 - Georgie: (added tests for Bad Request responses)
 - Lucy: Used [Django docs](https://docs.djangoproject.com/en/dev/topics/testing/tools/#django.test.Client.session) to work out how to mock sessions, [Django docs](https://docs.djangoproject.com/en/3.1/ref/models/fields/) to set fed_at as a default time in the model, and [FreezeGun](https://github.com/spulec/freezegun/) library to mock time, meaning that we were able to test adding a meal.
