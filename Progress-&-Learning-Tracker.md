@@ -21,3 +21,8 @@ Fri, 12 Feb
 Mon, 15 Feb
 - Georgie: (added tests for Bad Request responses)
 - Lucy: Used [Django docs](https://docs.djangoproject.com/en/dev/topics/testing/tools/#django.test.Client.session) to work out how to mock sessions, [Django docs](https://docs.djangoproject.com/en/3.1/ref/models/fields/) to set fed_at as a default time in the model, and [FreezeGun](https://github.com/spulec/freezegun/) library to mock time, meaning that we were able to test adding a meal.
+
+Wed, 17 Feb
+- Mel: Updated README and wrote a passing test for GetFood if incorrect code provided.
+
+Thurs, 18 Feb:
