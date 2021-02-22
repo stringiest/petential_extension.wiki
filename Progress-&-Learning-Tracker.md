@@ -25,4 +25,7 @@ Mon, 15 Feb
 Wed, 17 Feb
 - Mel: Updated README and wrote a passing test for GetFood if incorrect code provided.
 
-Thurs, 18 Feb:
+Thurs, 18 Feb
+
+Mon, 22 Feb
+Mel: We dedicated the full day to writing tests with the aim of getting to 100% coverage for our backend. Have successful passing tests for Food Class, it was simple to replicate it for Walks. Creating a Pack, Joining, Leaving and Getting a Pack were more challenging and we didn't find many useful resources to help us. The main issue was sessions, how to stub it, or how to interpolate the session key into the data being returned. We eventually solved this with the help of Tris and Simo. We changed how our data was returned from a b string to a JSON object which allowed us to interpolate the data. 
