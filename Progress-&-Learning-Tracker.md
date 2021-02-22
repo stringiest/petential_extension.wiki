@@ -29,3 +29,9 @@ Thurs, 18 Feb
 
 Mon, 22 Feb
 Mel: We dedicated the full day to writing tests with the aim of getting to 100% coverage for our backend. Have successful passing tests for Food Class, it was simple to replicate it for Walks. Creating a Pack, Joining, Leaving and Getting a Pack were more challenging and we didn't find many useful resources to help us. The main issue was sessions, how to stub it, or how to interpolate the session key into the data being returned. We eventually solved this with the help of Tris and Simo. We changed how our data was returned from a b string to a JSON object which allowed us to interpolate the data. 
+
+---
+
+How we generated a random room code:
+We imported the 'random' and 'string' modules at the top of our file. We then defined our function, and set the variable 'length' to 6. We started by asking the function to run while true. We set the variable code equal to an empty string that we called 'join' method that needs a parameter which needs to be an iterable object where all the returned values are strings. The parameter was the random module with choices() that returns a list with a random selection from the sequence of upper case letters from A to Z with the length equal to 6.
+To ensure the code is unique we filtered all our Pack objects by code and checked that the count of the list of objects returned is 0. If it is 0, we break out of the loop and return the code. 
